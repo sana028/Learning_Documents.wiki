@@ -45,4 +45,4 @@ Start by profiling performance and identifying bottlenecks
 Implement one optimization at a time, measure impact
  
  
-[image.png](https://cognine1.sharepoint.com/sites/OpenSourcePracticeGroup/Shared%20Documents/General/image.png)
+(![image](https://github.com/user-attachments/assets/ae945e9f-d7f4-4d2c-a438-ac5375a98516))
