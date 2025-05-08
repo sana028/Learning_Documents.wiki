@@ -1,0 +1,1 @@
+1.python is a case sensitive mean age,Age,AGE consider these three as different var names
